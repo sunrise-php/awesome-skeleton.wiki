@@ -9,4 +9,4 @@
 ## Cookbook
 
 * [Slugging](https://github.com/sunrise-php/awesome-skeleton/wiki/Slugging)
-* [Setting cookies](https://github.com/sunrise-php/awesome-skeleton/wiki/Set-Cookie-for-PSR-7)
+* [Set-Cookie](https://github.com/sunrise-php/awesome-skeleton/wiki/Set-Cookie-for-PSR-7)
