@@ -1,6 +1,6 @@
 ### Install middleware
 
-> Learn more about the [middleware](https://github.com/middlewares/trailing-slash)
+> Learn more about [the middleware](https://github.com/middlewares/trailing-slash)
 
 ```bash
 composer require middlewares/trailing-slash
