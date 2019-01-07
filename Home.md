@@ -8,6 +8,7 @@
 
 ## Cookbook
 
+* [Block referrer spammers](https://github.com/sunrise-php/awesome-skeleton/wiki/Block-referrer-spammers)
 * [Slugging](https://github.com/sunrise-php/awesome-skeleton/wiki/Slugging)
 * [Set-Cookie](https://github.com/sunrise-php/awesome-skeleton/wiki/Set-Cookie-for-PSR-7)
 * [Trailing slash control](https://github.com/sunrise-php/awesome-skeleton/wiki/Trailing-slash-control)
