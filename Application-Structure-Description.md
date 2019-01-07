@@ -33,7 +33,7 @@ Directory | Description
 `src/Http/Middleware` | Must contain the application middlewares
 `tests` | Must contain any tests for the application
 
-## Files descriptions
+## Files description
 
 File | Description
 -----|------------
