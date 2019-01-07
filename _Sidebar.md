@@ -6,6 +6,8 @@ Ask your questions in our chat.
 
 ---
 
+[Get more features for your application using Awesome PSR-15 Middleware](https://github.com/middlewares)
+
 [Read more about Doctrine ORM](https://www.doctrine-project.org/)
 
 [Read more about PHP-DI](http://php-di.org/)
