@@ -1,1 +1,5 @@
-Welcome to the awesome-skeleton wiki!
+* [Composer Installation](https://github.com/sunrise-php/awesome-skeleton/wiki/Composer-Installation)
+* [Application Installation](https://github.com/sunrise-php/awesome-skeleton/wiki/Application-Installation)
+* [Application Structure Description](https://github.com/sunrise-php/awesome-skeleton/wiki/Application-Structure-Description)
+* [Application Controllers](https://github.com/sunrise-php/awesome-skeleton/wiki/Application-Controllers)
+* [Application Entities (Models)](https://github.com/sunrise-php/awesome-skeleton/wiki/Application-Entities-(Models))
