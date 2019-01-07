@@ -1,4 +1,4 @@
-> For extended documentation, refer to [the official documentation](https://nginx.org/ru/docs/http/ngx_http_core_module.html#server)
+> For detailed documentation, refer to [the official documentation](https://nginx.org/ru/docs/http/ngx_http_core_module.html#server)
 
 ```
 server {
