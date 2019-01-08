@@ -6,7 +6,7 @@ Ask your questions in our chat:
 
 ---
 
-[Get more features for your application using Awesome&nbsp;PSR-15&nbsp;Middleware](https://github.com/middlewares)
+[Get more features for your&nbsp;application using Awesome&nbsp;PSR-15&nbsp;Middleware](https://github.com/middlewares)
 
 [Read more about Doctrine ORM](https://www.doctrine-project.org/)
 
