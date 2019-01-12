@@ -1,5 +1,6 @@
 ## Basis
 
+* [CS Fixer Installation](https://github.com/sunrise-php/awesome-skeleton/wiki/Coding-Standards-Fixer-installation)
 * [Composer Installation](https://github.com/sunrise-php/awesome-skeleton/wiki/Composer-Installation)
 * [Application Installation](https://github.com/sunrise-php/awesome-skeleton/wiki/Application-Installation)
 * [Application Structure Description](https://github.com/sunrise-php/awesome-skeleton/wiki/Application-Structure-Description)
