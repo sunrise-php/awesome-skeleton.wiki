@@ -16,7 +16,7 @@ Unzip the downloaded archive:
 tar -xzf roadrunner-1.3.0-linux-amd64.tar.gz
 ```
 
-Move the downloaded RoadRunner instance to the directory /usr/local/bin for to install RoadRunner globally:
+Move the downloaded RoadRunner instance to the directory `/usr/local/bin` for to install RoadRunner globally:
 
 ```bash
 mv roadrunner-1.3.0-linux-amd64/rr /usr/local/bin
