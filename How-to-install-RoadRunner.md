@@ -7,7 +7,7 @@ cd /tmp
 Download the latest version of RoadRunner for your OS from [the page](https://github.com/spiral/roadrunner/releases):
 
 ```bash
-wget https://github.com/spiral/roadrunner/releases/download/v1.3.0/roadrunner-1.3.0-linux-amd64.tar.gz
+wget https://github.com/spiral/roadrunner/releases/download/v1.3.5/roadrunner-1.3.5-linux-amd64.tar.gz
 ```
 
 Unzip the downloaded archive:
