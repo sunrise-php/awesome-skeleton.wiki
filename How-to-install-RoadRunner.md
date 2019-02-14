@@ -13,13 +13,13 @@ wget https://github.com/spiral/roadrunner/releases/download/v1.3.5/roadrunner-1.
 Unzip the downloaded archive:
 
 ```bash
-tar -xzf roadrunner-1.3.0-linux-amd64.tar.gz
+tar -xzf roadrunner-1.3.5-linux-amd64.tar.gz
 ```
 
 Move the downloaded RoadRunner instance to the directory `/usr/local/bin` for to install RoadRunner globally:
 
 ```bash
-mv roadrunner-1.3.0-linux-amd64/rr /usr/local/bin
+mv roadrunner-1.3.5-linux-amd64/rr /usr/local/bin
 ```
 
 Check that everything worked out:
